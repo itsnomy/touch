@@ -1,0 +1,13 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Android Studio / local config
+local.properties
+*.iml
+.idea/
+
+# Imported archive extraction
+src_extracted/
+.pocketdev/

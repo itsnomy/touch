@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Touch</string>
+    <string name="accessibility_service_label">Touch controls</string>
+    <string name="accessibility_service_summary">Keyboard pointer, scrolling, clicking, and power menu</string>
+    <string name="accessibility_service_description">Adds a virtual pointer, keyboard clicking and scrolling, and volume-key power menu. Requires accessibility access and display-over-other-apps access for keyboard controls.</string>
+</resources>
