@@ -27,6 +27,15 @@ android {
     testOptions {
         unitTests.returnDefaultValues = true
     }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            // Sign with the debug keystore so CI produces an installable APK.
+            // Replace with a dedicated signingConfig for store distribution.
+            signingConfig signingConfigs.debug
+        }
+    }
 }
 
 dependencies {
